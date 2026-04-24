@@ -64,10 +64,10 @@
     <properties>
         <maven.compiler.source>1.8</maven.compiler.source>
         <maven.compiler.target>1.8</maven.compiler.target>
-        <hibernate.version>5.4.21.Final</hibernate.version>
+        <hibernate.version>5.6.15.Final</hibernate.version>
         <aws-lambda-java-core.version>1.2.0</aws-lambda-java-core.version>
         <aws-lambda-java-events.version>3.1.0</aws-lambda-java-events.version>
-        <jackson-databind.version>2.11.2</jackson-databind.version>
+        <jackson-databind.version>2.12.7.1</jackson-databind.version>
         <postgresql.version>42.2.16</postgresql.version>
     </properties>
 
