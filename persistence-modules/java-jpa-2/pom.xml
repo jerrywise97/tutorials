@@ -130,7 +130,7 @@
     </build>
 
     <properties>
-        <hibernate.version>5.4.14.Final</hibernate.version>
+        <hibernate.version>7.4.1.Final</hibernate.version>
         <eclipselink.version>2.7.4</eclipselink.version>
         <javax.persistence-api.version>2.2</javax.persistence-api.version>
         <maven-compiler-plugin.version>3.5.1</maven-compiler-plugin.version>
