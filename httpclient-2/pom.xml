@@ -74,7 +74,7 @@
     </build>
 
     <properties>
-        <httpclient.version>4.5.8</httpclient.version>
+        <httpclient.version>4.5.14</httpclient.version>
         <httpclient5.version>5.1</httpclient5.version>
         <maven.compiler.source.version>11</maven.compiler.source.version>
         <maven.compiler.target.version>11</maven.compiler.target.version>
